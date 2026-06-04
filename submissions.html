@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Submissions | Vercel Recruitment BV</title>
+  <meta name="description" content="Private submissions panel for Vercel Recruitment BV."/>
+  <meta name="theme-color" content="#2175d9"/>
+  <link rel="manifest" href="/manifest.webmanifest"/>
+  <link rel="icon" href="/assets/images/logo.png" type="image/png"/>
+  <link rel="stylesheet" href="/assets/styles.css"/>
+  <link rel="canonical" href="/submissions.html"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="/index.html"><img class="brand-logo" decoding="async" src="/assets/images/logo.png" alt="Vercel Recruitment BV logo"/><span>Vercel Recruitment BV</span></a>
+      <nav class="navlinks">
+        <a href="/index.html"><span class="lang-copy lang-en">Home</span><span class="lang-copy lang-nl">Home</span><span class="lang-copy lang-pl">Start</span><span class="lang-copy lang-ro">Acasa</span></a>
+        <a href="/about.html"><span class="lang-copy lang-en">About</span><span class="lang-copy lang-nl">Over ons</span><span class="lang-copy lang-pl">O nas</span><span class="lang-copy lang-ro">Despre noi</span></a>
+        <a href="/services.html"><span class="lang-copy lang-en">Services</span><span class="lang-copy lang-nl">Diensten</span><span class="lang-copy lang-pl">Uslugi</span><span class="lang-copy lang-ro">Servicii</span></a>
+        <a href="/look-for-a-job.html"><span class="lang-copy lang-en">Look for a job</span><span class="lang-copy lang-nl">Vacatures</span><span class="lang-copy lang-pl">Szukaj pracy</span><span class="lang-copy lang-ro">Cauta job</span></a>
+        <a href="/register.html"><span class="lang-copy lang-en">Register</span><span class="lang-copy lang-nl">Registreren</span><span class="lang-copy lang-pl">Rejestracja</span><span class="lang-copy lang-ro">Inregistrare</span></a>
+        <a href="/contact.html"><span class="lang-copy lang-en">Contact</span><span class="lang-copy lang-nl">Contact</span><span class="lang-copy lang-pl">Kontakt</span><span class="lang-copy lang-ro">Contact</span></a>
+        <a class="active" href="/submissions.html"><span class="lang-copy lang-en">Submissions</span><span class="lang-copy lang-nl">Submissions</span><span class="lang-copy lang-pl">Zgloszenia</span><span class="lang-copy lang-ro">Submissions</span></a>
+        <div class="language-switcher"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="nl">NL</button><button type="button" data-set-lang="pl">PL</button><button type="button" data-set-lang="ro">RO</button></div>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="page-head">
+      <h1><span class="lang-copy lang-en">Application submissions</span><span class="lang-copy lang-nl">Application submissions</span><span class="lang-copy lang-pl">Zgloszenia kandydatow</span><span class="lang-copy lang-ro">Application submissions</span></h1>
+      <p class="lead"><span class="lang-copy lang-en">Private view for applicant details collected from the registration form.</span><span class="lang-copy lang-nl">Private view for applicant details collected from the registration form.</span><span class="lang-copy lang-pl">Prywatny widok danych kandydatow wyslanych przez formularz rejestracji.</span><span class="lang-copy lang-ro">Private view for applicant details collected from the registration form.</span></p>
+    </section>
+    <section class="section">
+      <div class="card admin-gate" id="adminGate">
+        <h2>Access key</h2>
+        <p class="meta">Enter the submissions access key. Local default: <strong>admin123</strong>.</p>
+        <label class="field"><span>Key</span><input type="password" id="submissionKey" autocomplete="current-password"/></label>
+        <button class="cta" type="button" id="loadSubmissions">Open submissions</button>
+        <p class="meta" id="submissionStatus"></p>
+      </div>
+      <div class="submissions-panel" id="submissionsPanel" hidden>
+        <div class="submissions-toolbar">
+          <p class="submissions-count" id="submissionsCount">0 submissions</p>
+          <button class="ghost" type="button" id="refreshSubmissions">Refresh</button>
+        </div>
+        <div class="submissions-list" id="submissionsList"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container">© 2026 Vercel Recruitment BV. Recruitment built around people, precision and momentum.</div></footer>
+  <script src="/assets/site.js"></script>
+  <script>
+    (() => {
+      const keyInput = document.getElementById('submissionKey');
+      const loadButton = document.getElementById('loadSubmissions');
+      const refreshButton = document.getElementById('refreshSubmissions');
+      const status = document.getElementById('submissionStatus');
+      const gate = document.getElementById('adminGate');
+      const panel = document.getElementById('submissionsPanel');
+      const list = document.getElementById('submissionsList');
+      const count = document.getElementById('submissionsCount');
+
+      keyInput.value = sessionStorage.getItem('submissions-key') || '';
+
+      const labels = {
+        receivedAt: 'Received',
+        name: 'Name',
+        surname: 'Surname',
+        email: 'E-mail',
+        phone: 'Phone',
+        dateOfBirth: 'Date of birth',
+        address: 'Address',
+        driversLicence: 'Drivers licence',
+        bsnNumber: 'BSN',
+        accountName: 'Account name',
+        iban: 'IBAN'
+      };
+
+      function field(label, value) {
+        const clean = value || '-';
+        return `<div class="submission-field"><strong>${label}</strong><span>${String(clean).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])}</span></div>`;
+      }
+
+      function renderSubmission(item) {
+        const cv = item.cv ? `${item.cv.name || '-'} (${Math.round((item.cv.size || 0) / 1024)} KB)` : '-';
+        return `<article class="card submission-card"><h3>${item.name || ''} ${item.surname || ''}</h3><div class="submission-grid">${Object.entries(labels).map(([key, label]) => field(label, item[key])).join('')}${field('CV', cv)}${field('Submission ID', item.id)}</div></article>`;
+      }
+
+      async function load() {
+        const key = keyInput.value.trim();
+        if (!key) {
+          status.textContent = 'Enter access key.';
+          return;
+        }
+
+        status.textContent = 'Loading submissions...';
+        const response = await fetch(`/api/submissions?key=${encodeURIComponent(key)}`);
+        if (!response.ok) {
+          status.textContent = 'Access denied or submissions endpoint unavailable.';
+          return;
+        }
+
+        sessionStorage.setItem('submissions-key', key);
+        const data = await response.json();
+        const submissions = data.submissions || [];
+        gate.hidden = true;
+        panel.hidden = false;
+        count.textContent = `${submissions.length} submission${submissions.length === 1 ? '' : 's'}`;
+        list.innerHTML = submissions.length ? submissions.map(renderSubmission).join('') : '<article class="card"><p class="meta">No submissions yet.</p></article>';
+      }
+
+      loadButton.addEventListener('click', load);
+      refreshButton.addEventListener('click', load);
+      keyInput.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') load();
+      });
+    })();
+  </script>
+</body>
+</html>
