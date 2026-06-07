@@ -66,17 +66,17 @@
       'Roofing Worker': 'Dakwerker',
       'Paver': 'Stratenmaker',
       'Sewer Pipe Installer': 'Rioolbuismonteur',
-      'Construction work in the Netherlands': 'Bouwwerk in Nederland',
-      'Work in the Netherlands': 'Werk in Nederland',
-      'Dutch employment contract': 'Nederlands arbeidscontract',
+      'Construction work': 'Bouwwerk',
+      'Production work': 'Productiewerk',
+      'Employment contract': 'Arbeidscontract',
       'Accommodation arranged by the employer': 'Huisvesting geregeld door de werkgever',
       'Health insurance': 'Zorgverzekering',
-      'Support from Polish-speaking consultants': 'Ondersteuning van Pools sprekende consultants',
+      'Support from recruitment consultants': 'Ondersteuning van recruitmentconsultants',
       'Responsibilities': 'Verantwoordelijkheden',
       'Requirements': 'Vereisten',
       'Operate production equipment, monitor output and keep products moving safely through the line. This role reflects common production operator duties: preparing the workstation, watching machine performance, checking quality and reporting faults before they slow down the shift.': 'Bedien productieapparatuur, bewaak de output en zorg dat producten veilig door de lijn blijven bewegen. Deze functie omvat typische taken van een productieoperator: de werkplek voorbereiden, machineprestaties controleren, kwaliteit bewaken en storingen melden voordat ze de dienst vertragen.',
       'Start and stop assigned equipment where trained, feed materials, check product quality, clear minor line issues and keep accurate basic production records. Maintain a clean work area, follow safety procedures and communicate shortages, damage or technical issues quickly.': 'Start en stop toegewezen apparatuur waar je hiervoor bent ingewerkt, voer materialen aan, controleer productkwaliteit, los kleine lijnproblemen op en houd basisproductieregistraties nauwkeurig bij. Houd de werkplek schoon, volg veiligheidsprocedures en meld tekorten, schade of technische problemen snel.',
-      'You must be reliable, punctual, able to follow safety instructions and comfortable working on your feet during active shifts. Basic English for safety briefings, respect for PPE rules and willingness to follow supervisor instructions are required. Previous factory, line or machine experience is helpful, but site-specific training can be provided.': 'Je bent betrouwbaar, stipt, kunt veiligheidsinstructies volgen en vindt het prettig om tijdens actieve diensten staand te werken. Basis Engels voor veiligheidsinstructies, respect voor PBM-regels en bereidheid om instructies van de leidinggevende te volgen zijn vereist. Ervaring in fabriek, lijnwerk of machinewerk is nuttig, maar training op locatie kan worden gegeven.',
+      'You must be reliable, punctual, able to follow safety instructions and comfortable working on your feet during active shifts. Basic English for safety briefings, respect for PPE rules and willingness to follow supervisor instructions are required. Previous factory, line or machine experience is helpful, but site-specific training can be provided.': 'Je bent betrouwbaar, stipt, kunt veiligheidsinstructies volgen en vindt het prettig om tijdens actieve diensten staand te werken. Basis Engels voor veiligheidsinstructies, respect voor PBM-regels en bereidheid om instructies van de leidinggevende te volgen zijn vereist. Ervaring in fabriek, lijnwerk of machinewerk is nuttig, maar praktische training kan worden gegeven.',
       'Assemble components at a workstation or line using hand tools, fixtures or simple production equipment. The role focuses on accurate fitting, repeatable quality and careful handling of parts, similar to common assembly vacancies in manufacturing and electronics environments.': 'Monteer onderdelen aan een werkstation of lijn met handgereedschap, mallen of eenvoudige productieapparatuur. De functie draait om nauwkeurig passen, constante kwaliteit en zorgvuldig omgaan met onderdelen, zoals gebruikelijk in assemblagefuncties binnen productie- en elektronicaomgevingen.',
       'Run and monitor industrial machinery in a structured production environment. This role matches typical machine operator work: checking settings, watching output, identifying faults and supporting consistent production quality throughout the shift.': 'Bedien en bewaak industriële machines in een gestructureerde productieomgeving. Deze functie past bij typisch machineoperatorwerk: instellingen controleren, output volgen, storingen herkennen en constante productiekwaliteit tijdens de dienst ondersteunen.',
       'Support quality standards by inspecting products, components, packaging or labels before goods move forward. The role reflects common quality control assistant duties, with emphasis on observation, accurate records and clear escalation of defects.': 'Ondersteun kwaliteitsnormen door producten, onderdelen, verpakkingen of labels te controleren voordat goederen doorgaan. De functie omvat typische taken van kwaliteitscontrole, met nadruk op observatie, nauwkeurige registratie en duidelijke melding van afwijkingen.',
@@ -87,7 +87,7 @@
       'Follow supervisor instructions, complete assigned tasks accurately, keep the work area clean and report issues quickly. Work safely with colleagues and support busy periods or handovers.': 'Volg instructies van de leidinggevende, voer toegewezen taken nauwkeurig uit, houd de werkplek schoon en meld problemen snel. Werk veilig met collega’s en ondersteun drukke periodes of overdrachten.',
       'Support warehouse operations by picking, packing, scanning, sorting or moving goods accurately. The role reflects common warehouse vacancies where order accuracy, safe manual handling and reliable attendance are central to daily performance.': 'Ondersteun magazijnwerkzaamheden door goederen nauwkeurig te picken, verpakken, scannen, sorteren of verplaatsen. Deze functie past bij veel magazijnfuncties waar ordernauwkeurigheid, veilig handmatig werken en betrouwbare aanwezigheid centraal staan.',
       'Pack products into boxes, trays or cartons, check labels and quantities, replenish packaging materials and remove damaged items. Keep the packing station clean, follow lifting and hygiene rules and support the line during busy periods.': 'Verpak producten in dozen, trays of kartons, controleer labels en aantallen, vul verpakkingsmateriaal aan en verwijder beschadigde items. Houd de pakplek schoon, volg til- en hygiëneregels en ondersteun de lijn tijdens drukke periodes.',
-      'Pick orders from locations, scan or label items, check quantities, pack goods for dispatch and keep aisles or benches tidy. Report stock differences, damaged items or equipment issues and support replenishment, returns or dispatch when needed.': 'Pick orders op locatie, scan of label artikelen, controleer aantallen, verpak goederen voor verzending en houd gangpaden of werkbanken netjes. Meld voorraadverschillen, beschadigde artikelen of apparatuurproblemen en ondersteun aanvulling, retouren of verzending waar nodig.'
+      'Pick orders from storage slots, scan or label items, check quantities, pack goods for dispatch and keep aisles or benches tidy. Report stock differences, damaged items or equipment issues and support replenishment, returns or dispatch when needed.': 'Pick orders uit opslagvakken, scan of label artikelen, controleer aantallen, verpak goederen voor verzending en houd gangpaden of werkbanken netjes. Meld voorraadverschillen, beschadigde artikelen of apparatuurproblemen en ondersteun aanvulling, retouren of verzending waar nodig.'
     },
     pl: {
       'Submissions': 'Zgłoszenia',
@@ -146,12 +146,12 @@
       'Roofing Worker': 'Pracownik dekarski',
       'Paver': 'Brukarz',
       'Sewer Pipe Installer': 'Monter rur kanalizacyjnych',
-      'Construction work in the Netherlands': 'Praca budowlana w Holandii',
-      'Work in the Netherlands': 'Praca w Holandii',
-      'Dutch employment contract': 'Holenderska umowa o pracę',
+      'Construction work': 'Praca budowlana',
+      'Production work': 'Praca produkcyjna',
+      'Employment contract': 'Umowa o pracę',
       'Accommodation arranged by the employer': 'Zakwaterowanie organizowane przez pracodawcę',
       'Health insurance': 'Ubezpieczenie zdrowotne',
-      'Support from Polish-speaking consultants': 'Wsparcie polskojęzycznych konsultantów',
+      'Support from recruitment consultants': 'Wsparcie konsultantów rekrutacyjnych',
       'Responsibilities': 'Obowiązki',
       'Requirements': 'Wymagania',
       'Operate production equipment, monitor output and keep products moving safely through the line. This role reflects common production operator duties: preparing the workstation, watching machine performance, checking quality and reporting faults before they slow down the shift.': 'Obsługuj urządzenia produkcyjne, monitoruj wydajność i dbaj o bezpieczny przepływ produktów przez linię. Rola obejmuje typowe obowiązki operatora produkcji: przygotowanie stanowiska, kontrolę pracy maszyn, sprawdzanie jakości i zgłaszanie usterek zanim spowolnią zmianę.',
@@ -167,7 +167,7 @@
       'Follow supervisor instructions, complete assigned tasks accurately, keep the work area clean and report issues quickly. Work safely with colleagues and support busy periods or handovers.': 'Przestrzegaj instrukcji przełożonego, dokładnie wykonuj przydzielone zadania, utrzymuj czyste stanowisko i szybko zgłaszaj problemy. Pracuj bezpiecznie z zespołem i wspieraj okresy wzmożonej pracy lub przekazania zmiany.',
       'Support warehouse operations by picking, packing, scanning, sorting or moving goods accurately. The role reflects common warehouse vacancies where order accuracy, safe manual handling and reliable attendance are central to daily performance.': 'Wspieraj pracę magazynu poprzez dokładne kompletowanie, pakowanie, skanowanie, sortowanie lub przenoszenie towarów. Rola odpowiada typowym ofertom magazynowym, gdzie dokładność zamówień, bezpieczna praca manualna i punktualna obecność są kluczowe.',
       'Pack products into boxes, trays or cartons, check labels and quantities, replenish packaging materials and remove damaged items. Keep the packing station clean, follow lifting and hygiene rules and support the line during busy periods.': 'Pakuj produkty do pudełek, tacek lub kartonów, sprawdzaj etykiety i ilości, uzupełniaj materiały opakowaniowe i usuwaj uszkodzone towary. Utrzymuj czyste stanowisko pakowania, przestrzegaj zasad podnoszenia i higieny oraz wspieraj linię w okresach dużego obciążenia.',
-      'Pick orders from locations, scan or label items, check quantities, pack goods for dispatch and keep aisles or benches tidy. Report stock differences, damaged items or equipment issues and support replenishment, returns or dispatch when needed.': 'Kompletuj zamówienia z lokalizacji, skanuj lub etykietuj artykuły, sprawdzaj ilości, pakuj towary do wysyłki i utrzymuj porządek w alejkach lub na stanowiskach. Zgłaszaj różnice magazynowe, uszkodzone towary lub problemy ze sprzętem oraz wspieraj uzupełnianie, zwroty lub wysyłkę w razie potrzeby.'
+      'Pick orders from storage slots, scan or label items, check quantities, pack goods for dispatch and keep aisles or benches tidy. Report stock differences, damaged items or equipment issues and support replenishment, returns or dispatch when needed.': 'Kompletuj zamówienia z miejsc składowania, skanuj lub etykietuj artykuły, sprawdzaj ilości, pakuj towary do wysyłki i utrzymuj porządek w alejkach lub na stanowiskach. Zgłaszaj różnice magazynowe, uszkodzone towary lub problemy ze sprzętem oraz wspieraj uzupełnianie, zwroty lub wysyłkę w razie potrzeby.'
     },
     ro: {
       'Submissions': 'Aplicații',
@@ -226,12 +226,12 @@
       'Roofing Worker': 'Lucrător acoperișuri',
       'Paver': 'Pavator',
       'Sewer Pipe Installer': 'Montator conducte canalizare',
-      'Construction work in the Netherlands': 'Muncă în construcții în Țările de Jos',
-      'Work in the Netherlands': 'Muncă în Țările de Jos',
-      'Dutch employment contract': 'Contract de muncă olandez',
+      'Construction work': 'Muncă în construcții',
+      'Production work': 'Muncă în producție',
+      'Employment contract': 'Contract de muncă',
       'Accommodation arranged by the employer': 'Cazare organizată de angajator',
       'Health insurance': 'Asigurare medicală',
-      'Support from Polish-speaking consultants': 'Suport din partea consultanților vorbitori de poloneză',
+      'Support from recruitment consultants': 'Suport din partea consultanților de recrutare',
       'Responsibilities': 'Responsabilități',
       'Requirements': 'Cerințe',
       'Operate production equipment, monitor output and keep products moving safely through the line. This role reflects common production operator duties: preparing the workstation, watching machine performance, checking quality and reporting faults before they slow down the shift.': 'Operează echipamente de producție, monitorizează rezultatele și menține fluxul produselor în siguranță pe linie. Rolul include sarcini obișnuite de operator producție: pregătirea postului, supravegherea performanței utilajelor, verificarea calității și raportarea defecțiunilor înainte ca acestea să încetinească schimbul.',
@@ -247,7 +247,7 @@
       'Follow supervisor instructions, complete assigned tasks accurately, keep the work area clean and report issues quickly. Work safely with colleagues and support busy periods or handovers.': 'Urmează instrucțiunile supervizorului, finalizează sarcinile alocate cu acuratețe, menține zona de lucru curată și raportează rapid problemele. Lucrează în siguranță cu colegii și susține perioadele aglomerate sau predările de schimb.',
       'Support warehouse operations by picking, packing, scanning, sorting or moving goods accurately. The role reflects common warehouse vacancies where order accuracy, safe manual handling and reliable attendance are central to daily performance.': 'Susține operațiunile de depozit prin picking, ambalare, scanare, sortare sau mutarea precisă a bunurilor. Rolul reflectă posturi obișnuite de depozit unde acuratețea comenzilor, manipularea manuală sigură și prezența fiabilă sunt esențiale.',
       'Pack products into boxes, trays or cartons, check labels and quantities, replenish packaging materials and remove damaged items. Keep the packing station clean, follow lifting and hygiene rules and support the line during busy periods.': 'Ambalează produse în cutii, tăvi sau cartoane, verifică etichetele și cantitățile, completează materialele de ambalare și elimină articolele deteriorate. Menține stația de ambalare curată, respectă regulile de ridicare și igienă și susține linia în perioade aglomerate.',
-      'Pick orders from locations, scan or label items, check quantities, pack goods for dispatch and keep aisles or benches tidy. Report stock differences, damaged items or equipment issues and support replenishment, returns or dispatch when needed.': 'Pregătește comenzi din locații, scanează sau etichetează articole, verifică cantități, ambalează bunuri pentru expediere și menține culoarele sau mesele ordonate. Raportează diferențe de stoc, articole deteriorate sau probleme cu echipamentele și susține reaprovizionarea, retururile sau expedierea când este necesar.'
+      'Pick orders from storage slots, scan or label items, check quantities, pack goods for dispatch and keep aisles or benches tidy. Report stock differences, damaged items or equipment issues and support replenishment, returns or dispatch when needed.': 'Pregătește comenzi din spații de depozitare, scanează sau etichetează articole, verifică cantități, ambalează bunuri pentru expediere și menține culoarele sau mesele ordonate. Raportează diferențe de stoc, articole deteriorate sau probleme cu echipamentele și susține reaprovizionarea, retururile sau expedierea când este necesar.'
     }
   };
 
@@ -268,12 +268,12 @@
     if (!normalized) return value;
     if (dictionary[normalized]) return dictionary[normalized];
 
-    const applyMatch = normalized.match(/^Register online for (.+)\. Add your contact details, availability, preferred shift pattern and CV if you have one\. Vercel Recruitment BV will review your application and contact you about the next steps\. Client company names and site details are not published on this advert\.$/);
+    const applyMatch = normalized.match(/^Register online for (.+)\. Add your contact details, availability, preferred shift pattern and CV if you have one\. Vercel Recruitment BV will review your application and contact you about the next steps\. Client company names are not published on this advert\.$/);
     if (applyMatch) {
       const role = translateDynamicText(applyMatch[1], lang);
-      if (lang === 'nl') return `Registreer online voor ${role}. Voeg je contactgegevens, beschikbaarheid, gewenste ploegendienst en CV toe als je die hebt. Vercel Recruitment BV beoordeelt je sollicitatie en neemt contact met je op over de volgende stappen. Namen van klantbedrijven en locatiedetails worden niet in deze advertentie gepubliceerd.`;
-      if (lang === 'pl') return `Zarejestruj się online na stanowisko ${role}. Dodaj dane kontaktowe, dostępność, preferowany system zmianowy oraz CV, jeśli je masz. Vercel Recruitment BV sprawdzi Twoje zgłoszenie i skontaktuje się z Tobą w sprawie kolejnych kroków. Nazwy firm klientów i szczegóły lokalizacji nie są publikowane w tym ogłoszeniu.`;
-      if (lang === 'ro') return `Înregistrează-te online pentru ${role}. Adaugă datele de contact, disponibilitatea, schimbul preferat și CV-ul dacă îl ai. Vercel Recruitment BV îți va analiza aplicația și te va contacta pentru pașii următori. Numele companiilor client și detaliile locației nu sunt publicate în acest anunț.`;
+      if (lang === 'nl') return `Registreer online voor ${role}. Voeg je contactgegevens, beschikbaarheid, gewenste ploegendienst en CV toe als je die hebt. Vercel Recruitment BV beoordeelt je sollicitatie en neemt contact met je op over de volgende stappen. Namen van klantbedrijven worden niet in deze advertentie gepubliceerd.`;
+      if (lang === 'pl') return `Zarejestruj się online na stanowisko ${role}. Dodaj dane kontaktowe, dostępność, preferowany system zmianowy oraz CV, jeśli je masz. Vercel Recruitment BV sprawdzi Twoje zgłoszenie i skontaktuje się z Tobą w sprawie kolejnych kroków. Nazwy firm klientów nie są publikowane w tym ogłoszeniu.`;
+      if (lang === 'ro') return `Înregistrează-te online pentru ${role}. Adaugă datele de contact, disponibilitatea, schimbul preferat și CV-ul dacă îl ai. Vercel Recruitment BV îți va analiza aplicația și te va contacta pentru pașii următori. Numele companiilor client nu sunt publicate în acest anunț.`;
     }
 
     let translated = normalized;
@@ -285,9 +285,6 @@
       });
 
     translated = translated
-      .replace(/\bNetherlands\b/g, lang === 'nl' ? 'Nederland' : (lang === 'pl' ? 'Holandia' : 'Țările de Jos'))
-      .replace(/\bTilburg\b/g, 'Tilburg')
-      .replace(/\bWaalwijk\b/g, 'Waalwijk')
       .replace(/€([0-9.,]+)\/hour/g, (_match, amount) => `€${amount}/${dictionary.hour || 'hour'}`)
       .replace(/([0-9.,]+) € gross \/ hour/g, (_match, amount) => `${amount} € ${dictionary.gross || 'gross'} / ${dictionary.hour || 'hour'}`)
       .replace(/([0-9.,]+) € gross\/hour/g, (_match, amount) => `${amount} € ${dictionary.gross || 'gross'}/${dictionary.hour || 'hour'}`);
@@ -407,64 +404,64 @@
         image: '/assets/images/jobs/bud6.png',
         title: 'Precast Concrete Production Worker',
         category: 'Production',
-        metaEn: 'Tilburg, Eindhoven, Haga • Full-time • 20,06 €/hour',
-        metaPl: 'Tilburg, Eindhoven, Haga • Full-time • 20,06 €/hour'
+        metaEn: 'Full-time • 20,06 €/hour',
+        metaPl: 'Full-time • 20,06 €/hour'
       },
       {
         href: '/jobs/job-27-pracownik-robot-ziemnych.html',
         image: '/assets/images/jobs/bud1.png',
         title: 'Earthworks Laborer',
         category: 'Construction',
-        metaEn: 'Netherlands • Full-time • 18,65 €/hour',
-        metaPl: 'Netherlands • Full-time • 18,65 €/hour'
+        metaEn: 'Full-time • 18,65 €/hour',
+        metaPl: 'Full-time • 18,65 €/hour'
       },
       {
         href: '/jobs/job-28-monter-konstrukcji-stalowych.html',
         image: '/assets/images/jobs/bud2.png',
         title: 'Steel Structure Installer',
         category: 'Construction',
-        metaEn: 'Netherlands • Full-time • 22,54 €/hour',
-        metaPl: 'Netherlands • Full-time • 22,54 €/hour'
+        metaEn: 'Full-time • 22,54 €/hour',
+        metaPl: 'Full-time • 22,54 €/hour'
       },
       {
         href: '/jobs/job-29-pracownik-budowy-mostow.html',
         image: '/assets/images/jobs/bud3.png',
         title: 'Bridge Construction Worker',
         category: 'Construction',
-        metaEn: 'Netherlands • Full-time • 21,35 €/hour',
-        metaPl: 'Netherlands • Full-time • 21,35 €/hour'
+        metaEn: 'Full-time • 21,35 €/hour',
+        metaPl: 'Full-time • 21,35 €/hour'
       },
       {
         href: '/jobs/job-30-monter-zabudowy-suchej.html',
         image: '/assets/images/jobs/bud4.png',
         title: 'Drywall Installer',
         category: 'Construction',
-        metaEn: 'Netherlands • Full-time • 19,20 €/hour',
-        metaPl: 'Netherlands • Full-time • 19,20 €/hour'
+        metaEn: 'Full-time • 19,20 €/hour',
+        metaPl: 'Full-time • 19,20 €/hour'
       },
       {
         href: '/jobs/job-31-pracownik-dekarski.html',
         image: '/assets/images/jobs/bud5.png',
         title: 'Roofing Worker',
         category: 'Construction',
-        metaEn: 'Netherlands • Full-time • 20,75 €/hour',
-        metaPl: 'Netherlands • Full-time • 20,75 €/hour'
+        metaEn: 'Full-time • 20,75 €/hour',
+        metaPl: 'Full-time • 20,75 €/hour'
       },
       {
         href: '/jobs/job-32-brukarz.html',
         image: '/assets/images/jobs/bud7.png',
         title: 'Paver',
         category: 'Construction',
-        metaEn: 'Netherlands • Full-time • 19,85 €/hour',
-        metaPl: 'Netherlands • Full-time • 19,85 €/hour'
+        metaEn: 'Full-time • 19,85 €/hour',
+        metaPl: 'Full-time • 19,85 €/hour'
       },
       {
         href: '/jobs/job-33-monter-rur-kanalizacyjnych.html',
         image: '/assets/images/jobs/bud8.png',
         title: 'Sewer Pipe Installer',
         category: 'Construction',
-        metaEn: 'Netherlands • Full-time • 21,90 €/hour',
-        metaPl: 'Netherlands • Full-time • 21,90 €/hour'
+        metaEn: 'Full-time • 21,90 €/hour',
+        metaPl: 'Full-time • 21,90 €/hour'
       }
     ];
 
@@ -532,7 +529,6 @@
           email: formData.get('email') || '',
           phone: formData.get('phone') || '',
           dateOfBirth: formData.get('date_of_birth') || '',
-          address: formData.get('address') || '',
           driversLicence: formData.get('drivers_licence_yes') ? 'yes' : (formData.get('drivers_licence_no') ? 'no' : ''),
           bsnNumber: formData.get('bsn_number') || '',
           accountName: formData.get('account_name') || '',
@@ -582,3 +578,5 @@
   ensureRegistrationRedirect();
   setLang(localStorage.getItem('vrb-lang') || 'en');
 })();
+
+
