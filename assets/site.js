@@ -501,7 +501,7 @@
       if (submitButton && stripeButton) {
         submitButton.disabled = true;
         submitButton.setAttribute('aria-disabled', 'true');
-        submitButton.title = 'Press the Stripe Subscribe button first';
+        submitButton.title = 'Press the Stripe Start verification button first';
 
         const enableSubmit = () => {
           stripeClicked = true;
